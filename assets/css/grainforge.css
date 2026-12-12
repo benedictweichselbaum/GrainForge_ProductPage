@@ -374,7 +374,7 @@ button:focus-visible { outline: 3px solid var(--amber-text); outline-offset: 3px
 .cta__body { flex: 1 1 480px; }
 .cta__body .lead { max-width: 520px; margin-top: 20px; font-size: 21px; }
 .cta__buy { flex: 0 1 380px; display: flex; flex-direction: column; gap: 22px; font-size: 17px; }
-.cta__price { font-family: var(--font-display); font-weight: 600; font-size: 60px; line-height: 1; }
+.cta__price { display: flex; flex-wrap: wrap; gap: 8px 24px; font-family: var(--font-display); font-weight: 600; font-size: clamp(36px, 12vw, 50px); line-height: 1; }
 
 /* ============================================================
    FOOTER
