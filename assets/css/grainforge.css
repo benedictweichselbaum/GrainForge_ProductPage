@@ -113,7 +113,6 @@ button:focus-visible { outline: 3px solid var(--amber-text); outline-offset: 3px
   border-top: 1px solid var(--line);
 }
 .specs dt { font-size: 22px; font-weight: 600; line-height: 1.3; }
-.specs dt span { display: block; font-size: 16px; font-weight: 400; color: var(--amber-text); }
 .specs dd { color: #c9c0b4; }
 .specs--controls .specs__row { grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 6px 32px; }
 
@@ -376,7 +375,6 @@ button:focus-visible { outline: 3px solid var(--amber-text); outline-offset: 3px
 .cta__body .lead { max-width: 520px; margin-top: 20px; font-size: 21px; }
 .cta__buy { flex: 0 1 380px; display: flex; flex-direction: column; gap: 22px; font-size: 17px; }
 .cta__price { font-family: var(--font-display); font-weight: 600; font-size: 60px; line-height: 1; }
-.cta__price span { font-size: 32px; }
 
 /* ============================================================
    FOOTER

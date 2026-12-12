@@ -47,7 +47,7 @@ From 1024px wide, every section between the hero and the download section fills 
 
 In the contact sheet (`.sheet`) every frame grows with its aspect ratio so that rows line up. Portrait frames need `frame--portrait`. `--row` sets how many frames share a row; check the row breaks when the frames change.
 
-Prices are hardcoded in `index.html` (hero and CTA), as is the required macOS version (CTA). The App Store link is in `index.html` (hero and CTA) and in the nav in `_layouts/default.html`.
+The price is hardcoded in `index.html` (hero and CTA), in euros only until the US price is set, as is the required macOS version (CTA). The App Store link is in `index.html` (hero and CTA) and in the nav in `_layouts/default.html`.
 
 Product claims follow the documentation (docs.grainforge.de). The copy uses British spelling ("colour"), except for names of controls in the app ("Color Negative").
 

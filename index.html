@@ -12,13 +12,13 @@ description: "GrainForge develops camera scans of colour and black-and-white neg
       <div class="hero__body">
         <h1 class="hero__title">Develop your film scans on the Mac</h1>
         <p class="hero__sub">
-          For colour and black-and-white negatives and slides. Add the folder of a roll, choose the
-          film type, and GrainForge develops every frame the way a darkroom would.
+          For colour and black-and-white negatives and slides. Add the folder with your
+          scans, choose the film type, and GrainForge develops every frame.
         </p>
         <a href="https://apps.apple.com/app/grainforge/id6738931818" class="badge-link" aria-label="Download GrainForge on the Mac App Store">
           <img src="{{ '/assets/logos/Download_on_the_Mac_App_Store_Badge_US-UK_RGB_blk_092917.svg' | relative_url }}" alt="Download on the Mac App Store" class="badge">
         </a>
-        <p class="hero__price">$17.99 or €19.99, paid once. No subscription.</p>
+        <p class="hero__price">€9.99 as a one-time purchase, no subscription</p>
       </div>
       <div class="hero__media">
         <div class="prints">
@@ -47,8 +47,8 @@ description: "GrainForge develops camera scans of colour and black-and-white neg
       <div class="section__head">
         <h2 class="heading">From negative to positive, automatically</h2>
         <p class="lead">
-          You choose the film type. GrainForge does the rest by itself for every frame, with no film
-          base to pick and no colour to sample.
+          You choose the film type. GrainForge then measures and develops each frame
+          by itself, so you don’t have to pick a film base or sample a colour.
         </p>
       </div>
       <!-- data-step is the step shown; without JavaScript that is the finished print -->
@@ -71,15 +71,15 @@ description: "GrainForge develops camera scans of colour and black-and-white neg
           </div>
         </div>
         <div class="process__steps">
-          <h3 class="process__title">What GrainForge does for you</h3>
+          <h3 class="process__title">What GrainForge does</h3>
           <ol>
           <li><button type="button" class="process__step" data-step-button="1" aria-pressed="false">
-            <span class="process__name">Reads the light</span>
-            <span class="process__text">RAW scans are decoded from the linear sensor data, without the camera’s tone curve.</span>
+            <span class="process__name">Reads the scan</span>
+            <span class="process__text">RAW files are decoded from the linear sensor data, without the camera’s tone curve.</span>
           </button></li>
           <li><button type="button" class="process__step" data-step-button="2" aria-pressed="false">
             <span class="process__name">Finds the picture</span>
-            <span class="process__text">Frame borders and the film holder are left out of the measurement.</span>
+            <span class="process__text">It leaves the frame borders and the film holder out of the measurement.</span>
           </button></li>
           <li><button type="button" class="process__step" data-step-button="3" aria-pressed="false">
             <span class="process__name">Removes the film base</span>
@@ -91,7 +91,7 @@ description: "GrainForge develops camera scans of colour and black-and-white neg
           </button></li>
           <li><button type="button" class="process__step" data-step-button="5" aria-pressed="true">
             <span class="process__name">Makes the print</span>
-            <span class="process__text">Exposure and paper grade are worked out for each frame, and the negative becomes a positive.</span>
+            <span class="process__text">It works out exposure and paper grade for the frame and turns the negative into a positive.</span>
           </button></li>
           </ol>
         </div>
@@ -104,16 +104,16 @@ description: "GrainForge develops camera scans of colour and black-and-white neg
     <div class="container darkroom">
       <img class="darkroom__panel" src="{{ '/assets/images/darkroom-controls.webp' | relative_url }}" alt="The Process and Print controls in the GrainForge sidebar" width="586" height="1238" loading="lazy">
       <div class="darkroom__body">
-        <h2 class="heading">Fine-tune the print by hand</h2>
+        <h2 class="heading">Adjust the print yourself</h2>
         <p class="lead">
-          With every control at zero you see the automatic print. From there you work with the terms
-          you know from the darkroom.
+          With all controls at zero you get the automatic print. The controls use darkroom units: exposure
+          in EV, paper in grades and colour filters in CC.
         </p>
         <dl class="specs specs--controls">
-          <div class="specs__row"><dt>Print Exposure <span>in EV</span></dt><dd>A shorter or longer exposure of the paper. Highlights and shadows roll off softly, as on paper.</dd></div>
-          <div class="specs__row"><dt>Paper Grade <span>in half grades</span></dt><dd>Harder or softer paper, like multigrade filters. Middle grey stays where it is.</dd></div>
-          <div class="specs__row"><dt>Split Grade <span>shadows and highlights</span></dt><dd>Separate grades for both ends, for deeper blacks without harsher highlights.</dd></div>
-          <div class="specs__row"><dt>Cyan, Magenta, Yellow <span>in CC units</span></dt><dd>Filters for the colour balance of colour negatives.</dd></div>
+          <div class="specs__row"><dt>Print Exposure </dt><dd>Makes the print lighter or darker. Highlights and shadows roll off softly, as on paper.</dd></div>
+          <div class="specs__row"><dt>Paper Grade </dt><dd>Changes the contrast in half grades, like multigrade filters. Middle grey stays the same.</dd></div>
+          <div class="specs__row"><dt>Split Grade </dt><dd>Sets the grade of shadows and highlights separately, for example to get deeper blacks without harsher highlights.</dd></div>
+          <div class="specs__row"><dt>Cyan, Magenta, Yellow </dt><dd>Filters that correct the colour balance of colour negatives.</dd></div>
         </dl>
       </div>
     </div>
@@ -122,7 +122,7 @@ description: "GrainForge develops camera scans of colour and black-and-white neg
   <!-- ===== APP WINDOW ===== -->
   <section class="section" id="editor">
     <div class="container window" data-tabs>
-      <h2 class="heading">The whole roll and every frame in one window</h2>
+      <h2 class="heading">Gallery and editor in one window</h2>
       <div class="window__tabs">
         <button type="button" class="button" data-tab="gallery" aria-pressed="true">Gallery</button>
         <button type="button" class="button" data-tab="develop" aria-pressed="false">Develop</button>
@@ -133,27 +133,27 @@ description: "GrainForge develops camera scans of colour and black-and-white neg
       </div>
       <div class="window__panels" aria-live="polite">
         <figure class="window__panel" data-panel="gallery">
-          <figcaption class="lead">See the whole roll developed. Select frames to rotate them, apply a preset or leave them out.</figcaption>
+          <figcaption class="lead">The gallery shows the developed roll. You can rotate several frames at once, apply a preset to them or exclude them.</figcaption>
           <img src="{{ '/assets/images/window-gallery.webp' | relative_url }}" alt="GrainForge gallery with a developed roll and the list of rolls in the sidebar" width="1900" height="1193" loading="lazy">
         </figure>
         <figure class="window__panel" data-panel="develop" hidden>
-          <figcaption class="lead">Choose the film type and the print is there. The histogram, darkroom controls and presets sit next to the photo.</figcaption>
+          <figcaption class="lead">In the editor, the histogram, the darkroom controls and your presets are next to the photo.</figcaption>
           <img src="{{ '/assets/images/window-develop.webp' | relative_url }}" alt="GrainForge editor with a developed colour negative and the darkroom controls" width="1900" height="1193" loading="lazy">
         </figure>
         <figure class="window__panel" data-panel="bw" hidden>
-          <figcaption class="lead">Black-and-white negatives go through the same steps on a single channel, onto a paper with a deeper black.</figcaption>
+          <figcaption class="lead">Black-and-white negatives are developed on a single channel and printed with a deeper black, like fibre paper.</figcaption>
           <img src="{{ '/assets/images/window-black-and-white.webp' | relative_url }}" alt="GrainForge editor with a black-and-white negative of a castle tower" width="1900" height="1193" loading="lazy">
         </figure>
         <figure class="window__panel" data-panel="crop" hidden>
-          <figcaption class="lead">Crop freely, to a common ratio or to your own. Rotate frames, and mirror the ones scanned from the wrong side.</figcaption>
+          <figcaption class="lead">Crop freely or to a fixed ratio. If a frame was scanned from the wrong side, you can mirror it.</figcaption>
           <img src="{{ '/assets/images/window-crop.webp' | relative_url }}" alt="Crop mode with the whole scan and the crop rectangle" width="1900" height="1193" loading="lazy">
         </figure>
         <figure class="window__panel" data-panel="detail" hidden>
-          <figcaption class="lead">Set white balance, light and colour on the finished print. The loupe shows grain and sharpness at full resolution.</figcaption>
+          <figcaption class="lead">White balance, light and colour change the finished print. The loupe shows part of the photo at full resolution, so you can judge grain and sharpness.</figcaption>
           <img src="{{ '/assets/images/window-detail.webp' | relative_url }}" alt="Colour and detail controls with the full-resolution loupe" width="1900" height="1193" loading="lazy">
         </figure>
         <figure class="window__panel" data-panel="export" hidden>
-          <figcaption class="lead">Write the whole roll or a selection as JPEG, PNG or TIFF. Excluded frames stay behind.</figcaption>
+          <figcaption class="lead">Export the whole roll or a selection as JPEG, PNG or TIFF. Excluded frames are skipped.</figcaption>
           <img src="{{ '/assets/images/window-export.webp' | relative_url }}" alt="Export dialog over the gallery" width="1900" height="1193" loading="lazy">
         </figure>
       </div>
@@ -164,7 +164,7 @@ description: "GrainForge develops camera scans of colour and black-and-white neg
   <section class="section section--light" id="roll">
     <div class="container">
       <div class="section__head">
-        <h2 class="heading">A folder is a roll, and you develop it as one</h2>
+        <h2 class="heading">Develop a whole roll at once</h2>
         <p class="lead">These are frames from one roll of Kodak 200, shot in Hamburg and developed in GrainForge.</p>
       </div>
       <div class="sheet">
@@ -185,9 +185,9 @@ description: "GrainForge develops camera scans of colour and black-and-white neg
         <figure class="frame frame--portrait"><img src="{{ '/assets/images/roll/34.webp' | relative_url }}" alt="Brick clock tower" width="293" height="440" loading="lazy"><figcaption>34</figcaption></figure>
       </div>
       <div class="columns">
-        <div><h3>Measured as a roll</h3><p>Film base and layer contrast belong to the film stock. GrainForge measures them across all the colour negatives in the folder, then fits exposure and balance to each frame.</p></div>
-        <div><h3>Presets for your film</h3><p>Edit one frame, save it as “Kodak Gold”, and apply it to the rest of the roll. Use it again on the next one.</p></div>
-        <div><h3>Edits that travel</h3><p>Copy the edits of one photo and insert them into any selection. The crop can be inserted on its own. One undo takes it all back.</p></div>
+        <div><h3>Measured across the roll</h3><p>Frames on the same film share its base colour and layer contrast. With six or more colour negatives in a folder, GrainForge measures both over the whole roll and only sets exposure and colour balance per frame.</p></div>
+        <div><h3>Presets</h3><p>Save the edits of one frame as a preset, for example “Kodak Gold”, and apply it to the rest of the roll or to your next roll on the same film.</p></div>
+        <div><h3>Copy and insert edits</h3><p>Copy the edits of one photo and insert them into all selected photos. The crop can be inserted separately. You can undo the change for all photos in one step.</p></div>
       </div>
     </div>
   </section>
@@ -196,8 +196,8 @@ description: "GrainForge develops camera scans of colour and black-and-white neg
   <section class="section" id="presentation">
     <div class="container show" data-tabs>
       <div class="show__body">
-        <h2 class="heading">Then switch off the lights and show them</h2>
-        <p class="lead">Presentation mode fills the screen with your photos, one at a time or as a slideshow. Move the pointer to the bottom edge and the film strip appears. Leave it alone and only the photo stays.</p>
+        <h2 class="heading">Show your photos full screen</h2>
+        <p class="lead">Presentation mode shows one photo at a time or runs a slideshow. When you move the pointer to the bottom edge, a film strip with the other photos appears. It hides again after a few seconds.</p>
         <div class="window__tabs">
           <button type="button" class="button" data-tab="film-strip" aria-pressed="true">With film strip</button>
           <button type="button" class="button" data-tab="photo" aria-pressed="false">Photo only</button>
@@ -217,14 +217,14 @@ description: "GrainForge develops camera scans of colour and black-and-white neg
   <!-- ===== FILES ===== -->
   <section class="section section--raised" id="files">
     <div class="container files">
-      <h2 class="heading files__title">Your scans stay exactly as they are</h2>
+      <h2 class="heading files__title">Your scans are never changed</h2>
       <dl class="specs files__specs">
-        <div class="specs__row"><dt>Your scans</dt><dd>Never changed. Developed pictures are written as new files.</dd></div>
-        <div class="specs__row"><dt>Your edits</dt><dd>Kept in a library on your Mac. Nothing is uploaded, and no sidecar files appear next to your scans.</dd></div>
+        <div class="specs__row"><dt>Your scans</dt><dd>GrainForge only reads them. Developed pictures are saved as new files.</dd></div>
+        <div class="specs__row"><dt>Your edits</dt><dd>Stored in a library on your Mac. GrainForge uploads nothing and writes no sidecar files next to your scans.</dd></div>
         <div class="specs__row"><dt>Reads RAW</dt><dd>CR2, NEF, ARW, RW2, DNG and RAW</dd></div>
         <div class="specs__row"><dt>Reads images</dt><dd>JPEG, PNG, TIFF, HEIC, WebP, GIF and BMP</dd></div>
         <div class="specs__row"><dt>Exports</dt><dd>JPEG, PNG or TIFF. PNG and TIFF in 16 bit when the scan has more than 8 bit per channel.</dd></div>
-        <div class="specs__row"><dt>Export size</dt><dd>Full size, or scaled to the long edge you set. The whole roll or just a selection.</dd></div>
+        <div class="specs__row"><dt>Export size</dt><dd>Full size, or scaled to a long edge you set.</dd></div>
       </dl>
     </div>
   </section>
@@ -233,15 +233,15 @@ description: "GrainForge develops camera scans of colour and black-and-white neg
   <section class="section section--amber" id="download">
     <div class="container cta">
       <div class="cta__body">
-        <h2 class="heading heading--large">Got a roll waiting?</h2>
-        <p class="lead">GrainForge is on the Mac App Store. You pay once and there is no subscription.</p>
+        <h2 class="heading heading--large">Get GrainForge</h2>
+        <p class="lead">A one-time purchase on the Mac App Store. There is no subscription.</p>
       </div>
       <div class="cta__buy">
-        <p class="cta__price">$17.99 <span>or</span> €19.99</p>
+        <p class="cta__price">€9.99</p>
         <a href="https://apps.apple.com/app/grainforge/id6738931818" class="badge-link" aria-label="Download GrainForge on the Mac App Store">
           <img src="{{ '/assets/logos/Download_on_the_Mac_App_Store_Badge_US-UK_RGB_blk_092917.svg' | relative_url }}" alt="Download on the Mac App Store" class="badge">
         </a>
-        <p>Requires macOS 14.6 or later. Prices may vary by region.</p>
+        <p>Requires macOS 14.6 or later. Prices vary by region.</p>
       </div>
     </div>
   </section>
