@@ -1,187 +1,251 @@
 ---
 layout: default
 permalink: /
-description: "GrainForge is a simple, streamlined and affordable tool for digital film processing on macOS."
+description: "GrainForge develops camera scans of colour and black-and-white negatives and slides on the Mac. One-time purchase, no subscription."
 ---
 
 <main>
 
   <!-- ===== HERO ===== -->
   <section class="hero">
-    <div class="hero__bg" style="background-image: url('{{ "/assets/appStore/final/compressed/title.webp" | relative_url }}');"></div>
-    <div class="hero__overlay"></div>
-    <div class="hero__content">
-      <h1 class="hero__title">GrainForge</h1>
-      <p class="hero__sub">Digitalize and develop your film —<br>fast, affordable, and built for Mac.</p>
-      <a href="https://apps.apple.com/app/grainforge/id6738931818" class="badge-link" aria-label="Download GrainForge on the Mac App Store">
-        <img src="{{ "/assets/logos/Download_on_the_Mac_App_Store_Badge_US-UK_RGB_blk_092917.svg" | relative_url }}"
-             alt="Download on the Mac App Store" class="badge">
-      </a>
-    </div>
-    <div class="hero__scroll" aria-hidden="true">
-      <div class="hero__scroll-line"></div>
+    <div class="hero__inner">
+      <div class="hero__body">
+        <h1 class="hero__title">Develop your film scans on the Mac</h1>
+        <p class="hero__sub">
+          For colour and black-and-white negatives and slides. Add the folder of a roll, choose the
+          film type, and GrainForge develops every frame the way a darkroom would.
+        </p>
+        <a href="https://apps.apple.com/app/grainforge/id6738931818" class="badge-link" aria-label="Download GrainForge on the Mac App Store">
+          <img src="{{ '/assets/logos/Download_on_the_Mac_App_Store_Badge_US-UK_RGB_blk_092917.svg' | relative_url }}" alt="Download on the Mac App Store" class="badge">
+        </a>
+        <p class="hero__price">$17.99 or €19.99, paid once. No subscription.</p>
+      </div>
+      <div class="hero__media">
+        <div class="prints">
+          <img class="print print--back-left" src="{{ '/assets/images/nuremberg.webp' | relative_url }}" alt="Black-and-white print of a castle tower in Nuremberg" width="1000" height="1490">
+          <img class="print print--back-right" src="{{ '/assets/images/footbridge.webp' | relative_url }}" alt="Colour print of a footbridge between brick warehouses in Hamburg" width="2200" height="1285">
+          <div class="print print--front">
+            <div class="develop" data-develop>
+              <img class="develop__img" src="{{ '/assets/images/developed.webp' | relative_url }}" alt="Developed colour photo of a white and red cargo ship in Hamburg harbour">
+              <img class="develop__img develop__img--negative" src="{{ '/assets/images/negative.webp' | relative_url }}" alt="The same frame as an orange colour negative">
+              <span class="develop__label develop__label--left">Negative</span>
+              <span class="develop__label develop__label--right">Developed</span>
+              <input class="develop__range" type="range" min="0" max="100" step="any" value="42" aria-label="Compare the negative with the developed photo">
+              <span class="develop__knob" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 7l-6 6 6 6M17 7l6 6-6 6"/></svg>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
-  <!-- ===== INTRO ===== -->
-  <section class="intro">
+  <!-- ===== AUTOMATIC DEVELOPMENT ===== -->
+  <section class="section section--orange" id="development">
     <div class="container">
-      <p class="intro__text">
-        GrainForge is a simple, streamlined, and affordable tool for digital film processing.
-        Whether you're scanning old negatives from your parents or working with fresh film stock,
-        GrainForge helps you digitalize and develop your images — tailored for speed and
-        reproducibility with custom presets for every film type.
-      </p>
+      <div class="section__head">
+        <h2 class="heading">From negative to positive, automatically</h2>
+        <p class="lead">
+          You choose the film type. GrainForge does the rest by itself for every frame, with no film
+          base to pick and no colour to sample.
+        </p>
+      </div>
+      <!-- data-step is the step shown; without JavaScript that is the finished print -->
+      <div class="process" data-process data-step="5">
+        <div class="process__view">
+          <div class="process__stage" role="img" aria-label="A frame of colour negative film on its way from the orange scan to the finished print">
+            <div class="process__zoom">
+              <img class="process__scan" src="{{ '/assets/images/process/scan.webp' | relative_url }}" alt="" loading="lazy">
+              <div class="process__frame">
+                <img class="process__layer process__layer--base" src="{{ '/assets/images/process/base-removed.webp' | relative_url }}" alt="" loading="lazy">
+                <img class="process__layer process__layer--balanced" src="{{ '/assets/images/process/balanced.webp' | relative_url }}" alt="" loading="lazy">
+                <div class="process__layer process__layer--paper"></div>
+                <img class="process__layer process__layer--print" src="{{ '/assets/images/process/print.webp' | relative_url }}" alt="" loading="lazy">
+              </div>
+            </div>
+          </div>
+          <div class="process__bar">
+            <p>Frame 04 of the Hamburg roll below</p>
+            <button type="button" class="button process__play" data-process-play hidden>Play again</button>
+          </div>
+        </div>
+        <div class="process__steps">
+          <h3 class="process__title">What GrainForge does for you</h3>
+          <ol>
+          <li><button type="button" class="process__step" data-step-button="1" aria-pressed="false">
+            <span class="process__name">Reads the light</span>
+            <span class="process__text">RAW scans are decoded from the linear sensor data, without the camera’s tone curve.</span>
+          </button></li>
+          <li><button type="button" class="process__step" data-step-button="2" aria-pressed="false">
+            <span class="process__name">Finds the picture</span>
+            <span class="process__text">Frame borders and the film holder are left out of the measurement.</span>
+          </button></li>
+          <li><button type="button" class="process__step" data-step-button="3" aria-pressed="false">
+            <span class="process__name">Removes the film base</span>
+            <span class="process__text">The scan is converted to density, and the orange or grey base is divided out.</span>
+          </button></li>
+          <li><button type="button" class="process__step" data-step-button="4" aria-pressed="false">
+            <span class="process__name">Balances the colour layers</span>
+            <span class="process__text">They are matched to each other, so a neutral grey in the scene comes out grey.</span>
+          </button></li>
+          <li><button type="button" class="process__step" data-step-button="5" aria-pressed="true">
+            <span class="process__name">Makes the print</span>
+            <span class="process__text">Exposure and paper grade are worked out for each frame, and the negative becomes a positive.</span>
+          </button></li>
+          </ol>
+        </div>
+      </div>
     </div>
   </section>
 
-  <!-- ===== FEATURES ===== -->
-  <section class="features">
+  <!-- ===== DARKROOM CONTROLS ===== -->
+  <section class="section section--raised" id="darkroom">
+    <div class="container darkroom">
+      <img class="darkroom__panel" src="{{ '/assets/images/darkroom-controls.webp' | relative_url }}" alt="The Process and Print controls in the GrainForge sidebar" width="586" height="1238" loading="lazy">
+      <div class="darkroom__body">
+        <h2 class="heading">Fine-tune the print by hand</h2>
+        <p class="lead">
+          With every control at zero you see the automatic print. From there you work with the terms
+          you know from the darkroom.
+        </p>
+        <dl class="specs specs--controls">
+          <div class="specs__row"><dt>Print Exposure <span>in EV</span></dt><dd>A shorter or longer exposure of the paper. Highlights and shadows roll off softly, as on paper.</dd></div>
+          <div class="specs__row"><dt>Paper Grade <span>in half grades</span></dt><dd>Harder or softer paper, like multigrade filters. Middle grey stays where it is.</dd></div>
+          <div class="specs__row"><dt>Split Grade <span>shadows and highlights</span></dt><dd>Separate grades for both ends, for deeper blacks without harsher highlights.</dd></div>
+          <div class="specs__row"><dt>Cyan, Magenta, Yellow <span>in CC units</span></dt><dd>Filters for the colour balance of colour negatives.</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
 
-    <!-- 01 · Negative Processing -->
-    <div class="feature" id="negative-processing">
-      <div class="container">
-        <div class="feature__inner">
-          <div class="feature__body">
-            <span class="step-chip" aria-hidden="true">01</span>
-            <span class="eyebrow">Negative Processing</span>
-            <h2 class="feature__title">From negative<br>to finished image</h2>
-            <p class="feature__desc">
-              Transform your negative film scans with precision. Fine-tune tone and tint to match your preferences, change lighting, adjust the colors and save configurations
-              as reusable presets — for both color and black-and-white film.
-            </p>
-          </div>
-          <div class="feature__media">
-            <div class="feature__shots">
-              <figure class="shot">
-                <img src="{{ "/assets/appStore/final/compressed/negative_edit.webp" | relative_url }}" alt="Negative scan input" loading="lazy">
-                <figcaption>Negative Input</figcaption>
-              </figure>
-              <figure class="shot">
-                <img src="{{ "/assets/appStore/final/compressed/edit_positive.webp" | relative_url }}" alt="Processed positive output" loading="lazy">
-                <figcaption>Processed Output</figcaption>
-              </figure>
-            </div>
-          </div>
+  <!-- ===== APP WINDOW ===== -->
+  <section class="section" id="editor">
+    <div class="container window" data-tabs>
+      <h2 class="heading">The whole roll and every frame in one window</h2>
+      <div class="window__tabs">
+        <button type="button" class="button" data-tab="gallery" aria-pressed="true">Gallery</button>
+        <button type="button" class="button" data-tab="develop" aria-pressed="false">Develop</button>
+        <button type="button" class="button" data-tab="bw" aria-pressed="false">Black and white</button>
+        <button type="button" class="button" data-tab="crop" aria-pressed="false">Crop</button>
+        <button type="button" class="button" data-tab="detail" aria-pressed="false">Colour and detail</button>
+        <button type="button" class="button" data-tab="export" aria-pressed="false">Export</button>
+      </div>
+      <div class="window__panels" aria-live="polite">
+        <figure class="window__panel" data-panel="gallery">
+          <figcaption class="lead">See the whole roll developed. Select frames to rotate them, apply a preset or leave them out.</figcaption>
+          <img src="{{ '/assets/images/window-gallery.webp' | relative_url }}" alt="GrainForge gallery with a developed roll and the list of rolls in the sidebar" width="1900" height="1193" loading="lazy">
+        </figure>
+        <figure class="window__panel" data-panel="develop" hidden>
+          <figcaption class="lead">Choose the film type and the print is there. The histogram, darkroom controls and presets sit next to the photo.</figcaption>
+          <img src="{{ '/assets/images/window-develop.webp' | relative_url }}" alt="GrainForge editor with a developed colour negative and the darkroom controls" width="1900" height="1193" loading="lazy">
+        </figure>
+        <figure class="window__panel" data-panel="bw" hidden>
+          <figcaption class="lead">Black-and-white negatives go through the same steps on a single channel, onto a paper with a deeper black.</figcaption>
+          <img src="{{ '/assets/images/window-black-and-white.webp' | relative_url }}" alt="GrainForge editor with a black-and-white negative of a castle tower" width="1900" height="1193" loading="lazy">
+        </figure>
+        <figure class="window__panel" data-panel="crop" hidden>
+          <figcaption class="lead">Crop freely, to a common ratio or to your own. Rotate frames, and mirror the ones scanned from the wrong side.</figcaption>
+          <img src="{{ '/assets/images/window-crop.webp' | relative_url }}" alt="Crop mode with the whole scan and the crop rectangle" width="1900" height="1193" loading="lazy">
+        </figure>
+        <figure class="window__panel" data-panel="detail" hidden>
+          <figcaption class="lead">Set white balance, light and colour on the finished print. The loupe shows grain and sharpness at full resolution.</figcaption>
+          <img src="{{ '/assets/images/window-detail.webp' | relative_url }}" alt="Colour and detail controls with the full-resolution loupe" width="1900" height="1193" loading="lazy">
+        </figure>
+        <figure class="window__panel" data-panel="export" hidden>
+          <figcaption class="lead">Write the whole roll or a selection as JPEG, PNG or TIFF. Excluded frames stay behind.</figcaption>
+          <img src="{{ '/assets/images/window-export.webp' | relative_url }}" alt="Export dialog over the gallery" width="1900" height="1193" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHOLE ROLL ===== -->
+  <section class="section section--light" id="roll">
+    <div class="container">
+      <div class="section__head">
+        <h2 class="heading">A folder is a roll, and you develop it as one</h2>
+        <p class="lead">These are frames from one roll of Kodak 200, shot in Hamburg and developed in GrainForge.</p>
+      </div>
+      <div class="sheet">
+        <figure class="frame"><img src="{{ '/assets/images/roll/03.webp' | relative_url }}" alt="Footbridge into the Speicherstadt" width="525" height="345" loading="lazy"><figcaption>03</figcaption></figure>
+        <figure class="frame"><img src="{{ '/assets/images/roll/04.webp' | relative_url }}" alt="Harbour boats behind a row of love locks" width="525" height="345" loading="lazy"><figcaption>04</figcaption></figure>
+        <figure class="frame frame--portrait"><img src="{{ '/assets/images/roll/05.webp' | relative_url }}" alt="Steel arch bridge with a wooden deck" width="293" height="440" loading="lazy"><figcaption>05</figcaption></figure>
+        <figure class="frame"><img src="{{ '/assets/images/roll/06.webp' | relative_url }}" alt="Canal between brick warehouses" width="525" height="345" loading="lazy"><figcaption>06</figcaption></figure>
+        <figure class="frame frame--portrait"><img src="{{ '/assets/images/roll/07.webp' | relative_url }}" alt="Elbphilharmonie behind a brick wall" width="293" height="440" loading="lazy"><figcaption>07</figcaption></figure>
+        <figure class="frame"><img src="{{ '/assets/images/roll/11.webp' | relative_url }}" alt="Covered walkway in low sun" width="525" height="345" loading="lazy"><figcaption>11</figcaption></figure>
+        <figure class="frame"><img src="{{ '/assets/images/roll/12.webp' | relative_url }}" alt="Harbour with the Elbphilharmonie" width="525" height="345" loading="lazy"><figcaption>12</figcaption></figure>
+        <figure class="frame"><img src="{{ '/assets/images/roll/13.webp' | relative_url }}" alt="The Cap San Diego at the quay" width="525" height="345" loading="lazy"><figcaption>13</figcaption></figure>
+        <figure class="frame frame--portrait"><img src="{{ '/assets/images/roll/14.webp' | relative_url }}" alt="Bow of a white and red ship" width="293" height="440" loading="lazy"><figcaption>14</figcaption></figure>
+        <figure class="frame"><img src="{{ '/assets/images/roll/19.webp' | relative_url }}" alt="Person in a panda costume in front of a sailing ship" width="525" height="345" loading="lazy"><figcaption>19</figcaption></figure>
+        <figure class="frame"><img src="{{ '/assets/images/roll/20.webp' | relative_url }}" alt="Gull over the harbour" width="525" height="345" loading="lazy"><figcaption>20</figcaption></figure>
+        <figure class="frame"><img src="{{ '/assets/images/roll/24.webp' | relative_url }}" alt="The old Elbe tunnel" width="525" height="345" loading="lazy"><figcaption>24</figcaption></figure>
+        <figure class="frame"><img src="{{ '/assets/images/roll/29.webp' | relative_url }}" alt="Lamp in a tiled stairwell" width="525" height="345" loading="lazy"><figcaption>29</figcaption></figure>
+        <figure class="frame frame--portrait"><img src="{{ '/assets/images/roll/33.webp' | relative_url }}" alt="Long shadows on the town hall square" width="293" height="440" loading="lazy"><figcaption>33</figcaption></figure>
+        <figure class="frame frame--portrait"><img src="{{ '/assets/images/roll/34.webp' | relative_url }}" alt="Brick clock tower" width="293" height="440" loading="lazy"><figcaption>34</figcaption></figure>
+      </div>
+      <div class="columns">
+        <div><h3>Measured as a roll</h3><p>Film base and layer contrast belong to the film stock. GrainForge measures them across all the colour negatives in the folder, then fits exposure and balance to each frame.</p></div>
+        <div><h3>Presets for your film</h3><p>Edit one frame, save it as “Kodak Gold”, and apply it to the rest of the roll. Use it again on the next one.</p></div>
+        <div><h3>Edits that travel</h3><p>Copy the edits of one photo and insert them into any selection. The crop can be inserted on its own. One undo takes it all back.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRESENTATION ===== -->
+  <section class="section" id="presentation">
+    <div class="container show" data-tabs>
+      <div class="show__body">
+        <h2 class="heading">Then switch off the lights and show them</h2>
+        <p class="lead">Presentation mode fills the screen with your photos, one at a time or as a slideshow. Move the pointer to the bottom edge and the film strip appears. Leave it alone and only the photo stays.</p>
+        <div class="window__tabs">
+          <button type="button" class="button" data-tab="film-strip" aria-pressed="true">With film strip</button>
+          <button type="button" class="button" data-tab="photo" aria-pressed="false">Photo only</button>
+        </div>
+      </div>
+      <div class="show__panels">
+        <div class="window__panel" data-panel="film-strip">
+          <img src="{{ '/assets/images/presentation-film-strip.webp' | relative_url }}" alt="Presentation mode with the film strip and the control bar over a photo of a footbridge in Hamburg" width="2200" height="1376" loading="lazy">
+        </div>
+        <div class="window__panel" data-panel="photo" hidden>
+          <img src="{{ '/assets/images/presentation.webp' | relative_url }}" alt="The same photo in presentation mode, full screen without any controls" width="2200" height="1376" loading="lazy">
         </div>
       </div>
     </div>
+  </section>
 
-    <!-- 02 · Photo Editing (flip) -->
-    <div class="feature feature--alt feature--flip" id="photo-editing">
-      <div class="container">
-        <div class="feature__inner">
-          <div class="feature__body">
-            <span class="step-chip" aria-hidden="true">02</span>
-            <span class="eyebrow">Photo Editing</span>
-            <h2 class="feature__title">Full control over<br>every scan</h2>
-            <p class="feature__desc">
-              Adjust brightness, exposure, and contrast. Fine-tune color temperature and tint.
-              Crop, mirror, or rotate to perfect your composition. Everything you need to refine
-              your scans — nothing you don't.
-            </p>
-          </div>
-          <div class="feature__media">
-            <div class="feature__shots">
-              <figure class="shot">
-                <img src="{{ "/assets/appStore/final/compressed/edit.webp" | relative_url }}" alt="Light and color editing" loading="lazy">
-                <figcaption>Light &amp; Color</figcaption>
-              </figure>
-              <figure class="shot">
-                <img src="{{ "/assets/appStore/final/compressed/crop.webp" | relative_url }}" alt="Crop and rotate" loading="lazy">
-                <figcaption>Crop &amp; Rotate</figcaption>
-              </figure>
-            </div>
-          </div>
-        </div>
-      </div>
+  <!-- ===== FILES ===== -->
+  <section class="section section--raised" id="files">
+    <div class="container files">
+      <h2 class="heading files__title">Your scans stay exactly as they are</h2>
+      <dl class="specs files__specs">
+        <div class="specs__row"><dt>Your scans</dt><dd>Never changed. Developed pictures are written as new files.</dd></div>
+        <div class="specs__row"><dt>Your edits</dt><dd>Kept in a library on your Mac. Nothing is uploaded, and no sidecar files appear next to your scans.</dd></div>
+        <div class="specs__row"><dt>Reads RAW</dt><dd>CR2, NEF, ARW, RW2, DNG and RAW</dd></div>
+        <div class="specs__row"><dt>Reads images</dt><dd>JPEG, PNG, TIFF, HEIC, WebP, GIF and BMP</dd></div>
+        <div class="specs__row"><dt>Exports</dt><dd>JPEG, PNG or TIFF. PNG and TIFF in 16 bit when the scan has more than 8 bit per channel.</dd></div>
+        <div class="specs__row"><dt>Export size</dt><dd>Full size, or scaled to the long edge you set. The whole roll or just a selection.</dd></div>
+      </dl>
     </div>
-
-    <!-- 03 · Batch Processing -->
-    <div class="feature" id="batch-processing">
-      <div class="container">
-        <div class="feature__inner">
-          <div class="feature__body">
-            <span class="step-chip" aria-hidden="true">03</span>
-            <span class="eyebrow">Batch Processing</span>
-            <h2 class="feature__title">An entire roll<br>in seconds</h2>
-            <p class="feature__desc">
-              Apply custom presets to entire galleries, transfer edits or crops from one image to all
-              others in seconds, and export your finished photos in one go — perfectly processed
-              and ready to share.
-            </p>
-          </div>
-          <div class="feature__media">
-            <div class="feature__shots">
-              <figure class="shot">
-                <img src="{{ "/assets/appStore/final/compressed/batch_processing.webp" | relative_url }}" alt="Gallery batch edit" loading="lazy">
-                <figcaption>Mass Edit</figcaption>
-              </figure>
-              <figure class="shot">
-                <img src="{{ "/assets/appStore/final/compressed/mass_cropping.webp" | relative_url }}" alt="Gallery mass crop" loading="lazy">
-                <figcaption>Mass Crop</figcaption>
-              </figure>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- 04 · Export (flip) -->
-    <div class="feature feature--alt feature--flip" id="export">
-      <div class="container">
-        <div class="feature__inner">
-          <div class="feature__body">
-            <span class="step-chip" aria-hidden="true">04</span>
-            <span class="eyebrow">Export</span>
-            <h2 class="feature__title">Share your entire roll,<br>in one go</h2>
-            <p class="feature__desc">
-              Export whole rolls of film at once. Select your preferred format, configure your output
-              settings, and send all your finished scans where they need to go — ready to print,
-              share, or archive.
-            </p>
-          </div>
-          <div class="feature__media">
-            <div class="feature__shots feature__shots--single">
-              <figure class="shot">
-                <img src="{{ "/assets/appStore/final/compressed/export.webp" | relative_url }}" alt="Export view" loading="lazy">
-                <figcaption>Bulk Export</figcaption>
-              </figure>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-
   </section>
 
   <!-- ===== CTA ===== -->
-  <section class="cta">
-    <div class="container cta__inner">
-      <h2 class="cta__title">Ready to develop your film?</h2>
-      <p class="cta__sub">Available exclusively on the Mac App Store</p>
-
-      <div class="pricing">
-        <div class="pricing__prices">
-          <div class="pricing__item">
-            <span class="pricing__amount">$17.99</span>
-            <span class="pricing__currency">USD</span>
-          </div>
-          <div class="pricing__divider" aria-hidden="true"></div>
-          <div class="pricing__item">
-            <span class="pricing__amount">€19.99</span>
-            <span class="pricing__currency">EUR</span>
-          </div>
-        </div>
-        <p class="pricing__note">One-time purchase — no subscription</p>
-        <p class="pricing__note">Prices may vary by region.</p>
+  <section class="section section--amber" id="download">
+    <div class="container cta">
+      <div class="cta__body">
+        <h2 class="heading heading--large">Got a roll waiting?</h2>
+        <p class="lead">GrainForge is on the Mac App Store. You pay once and there is no subscription.</p>
       </div>
-
-      <a href="https://apps.apple.com/app/grainforge/id6738931818" class="badge-link" aria-label="Download GrainForge on the Mac App Store">
-        <img src="{{ "/assets/logos/Download_on_the_Mac_App_Store_Badge_US-UK_RGB_blk_092917.svg" | relative_url }}"
-             alt="Download on the Mac App Store" class="badge">
-      </a>
+      <div class="cta__buy">
+        <p class="cta__price">$17.99 <span>or</span> €19.99</p>
+        <a href="https://apps.apple.com/app/grainforge/id6738931818" class="badge-link" aria-label="Download GrainForge on the Mac App Store">
+          <img src="{{ '/assets/logos/Download_on_the_Mac_App_Store_Badge_US-UK_RGB_blk_092917.svg' | relative_url }}" alt="Download on the Mac App Store" class="badge">
+        </a>
+        <p>Requires macOS 14.6 or later. Prices may vary by region.</p>
+      </div>
     </div>
   </section>
 
 </main>
+
+<script src="{{ '/assets/js/grainforge.js' | relative_url }}" defer></script>
