@@ -9,3 +9,12 @@ encoding: UTF-8
 
 plugins:
   - jekyll-seo-tag
+
+# Setting this replaces Jekyll's default excludes, so they are repeated here.
+exclude:
+  - CLAUDE.md
+  - CNAME
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
