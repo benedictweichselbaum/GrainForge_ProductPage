@@ -392,6 +392,7 @@ button:focus-visible { outline: 3px solid var(--amber-text); outline-offset: 3px
 .footer__links { display: flex; flex-wrap: wrap; gap: 4px 28px; }
 .footer__link { display: flex; align-items: center; min-height: 44px; color: var(--text-mid); }
 .footer__link:hover { color: var(--paper); }
+.footer__badge img { display: block; width: auto; height: 58px; }
 
 /* ============================================================
    TEXT PAGES (layout: page)
