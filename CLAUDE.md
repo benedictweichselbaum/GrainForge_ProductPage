@@ -47,7 +47,7 @@ From 1024px wide, every section between the hero and the download section fills 
 
 In the contact sheet (`.sheet`) every frame grows with its aspect ratio so that rows line up. Portrait frames need `frame--portrait`. `--row` sets how many frames share a row; check the row breaks when the frames change.
 
-The price is hardcoded in `index.html` (hero and CTA), in euros, US dollars and pounds, as is the required macOS version (CTA). The App Store link is in `index.html` (hero and CTA) and in the nav in `_layouts/default.html`.
+The app is free to download with 36 photo exports; the full version is a one-time in-app purchase. Its price and the export limit are hardcoded in `index.html` (hero and CTA), the price in euros, US dollars and pounds, as is the required macOS version (CTA). The App Store link is in `index.html` (hero and CTA) and in the nav in `_layouts/default.html`.
 
 Product claims follow the documentation (docs.grainforge.de). The copy uses British spelling ("colour"), except for names of controls in the app ("Color Negative").
 
